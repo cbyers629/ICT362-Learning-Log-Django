@@ -1,6 +1,7 @@
-# Python virtual environment
+# Python virtual environments
 ll_env/
 venv/
+.venv/
 .env/
 
 # Python cache files
@@ -10,10 +11,14 @@ __pycache__/
 
 # Django database
 db.sqlite3
+db.sqlite3-journal
 
-# Local environment settings
+# Local environment settings and secrets
 .env
 .env.*
+
+# Django collected static files
+/staticfiles/
 
 # Editor and operating system files
 .vscode/
@@ -22,3 +27,15 @@ Thumbs.db
 
 # Temporary files
 *.log
+
+# Academic assignment documents
+/Craig_Byers_Lesson_*.docx
+/Craig_Byers_Lesson_*.pdf
+
+# Academic assignment screenshots
+/Mod_14_Screenshots/
+/Screenshots/
+
+# Redundant nested Django project
+/learning_log/learning_log/
+/learning_log/manage.py
