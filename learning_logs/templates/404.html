@@ -1,0 +1,14 @@
+{% extends "learning_logs/base.html" %}
+
+{% block page_header %}
+    <h1>Page Not Found (404)</h1>
+{% endblock page_header %}
+
+{% block content %}
+    <p>The requested page could not be found or you do not have permission to access it.</p>
+
+    <a class="btn btn-primary"
+       href="{% url 'learning_logs:index' %}">
+        Return to Home
+    </a>
+{% endblock content %}
